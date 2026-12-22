@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #3f4657;
+  font-size: 14px;
+  padding: 15px;
+}
+
+main {
+  width: 100%;
+  max-width: 550px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.hero-section {
+  background: #6943fe;
+  color: #fff;
+  padding: 30px;
+  display: grid;
+  gap: 10px;
+}
+
+.hero-section h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+}
+
+input {
+  width: 130px;
+  height: 85px;
+  margin: 20px auto 0;
+  font-size: 3rem;
+  font-weight: 700;
+  color: white;
+  background: transparent;
+  border: 2px solid #b295ff;
+  border-radius: 10px;
+  text-align: center;
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+button {
+  width: 130px;
+  height: 44px;
+  margin: 15px auto 0;
+  background: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.calculations {
+  background: #f4f4f4;
+  padding: 10px;
+  display: grid;
+}
+
+.output-section {
+  background: white;
+  padding: 15px 6px;
+  border-radius: 10px;
+}
+
+#calcOut {
+  padding: 10px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  font-size: 0.8rem;
+}

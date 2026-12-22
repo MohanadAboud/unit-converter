@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <title>Unit converter</title>
+  </head>
+  <body>
+    <main>
+      <div class="hero-section">
+        <h1>Metric/Imperical Unit Conversion</h1>
+        <input type="number" id="input-el" />
+        <button id="convert-btn">Convert</button>
+      </div>
+
+      <div class="calculations">
+        <div class="output-section">
+          <h3>Lenght (Meter/Feet)</h3>
+          <div id="calcOut">
+            <p id="Meter"></p>
+            <p id="Feet"></p>
+          </div>
+        </div>
+      </div>
+      <div class="calculations">
+        <div class="output-section">
+          <h3>Volume (Liters/Gallons)</h3>
+          <div id="calcOut">
+            <p id="Liters"></p>
+            <p id="Gallons"></p>
+          </div>
+        </div>
+      </div>
+      <div class="calculations">
+        <div class="output-section">
+          <h3>Mass (Kilograms/Pounds)</h3>
+          <div id="calcOut">
+            <p id="Kilograms"></p>
+            <p id="Pounds"></p>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="convert.js"></script>
+  </body>
+</html>
